@@ -1,0 +1,8 @@
+conv with pallavi: 279/588
+paam with pallavi: 425/425
+--- conv-1 title=அல்லேலூயா கர்த்தரையே ஏகமாய்த் துதியுங்கள்
+  first stanza kind=saranam line0=தம்புரோடும் வீணையோடும் கர்த்தரைத் துதியுங்கள்
+--- conv-4 title=கர்த்தரைத் துதியுங்கள் அவர் நல்லவர்
+  first stanza kind=saranam line0=தேவாதி தேவனைத் துதித்திடுங்கள்
+--- conv-7 title=என்னை மறவா இயேசு நாதா
+  first stanza kind=saranam line0=வல்ல ஜீவ வாக்குத்தத்தங்கள்

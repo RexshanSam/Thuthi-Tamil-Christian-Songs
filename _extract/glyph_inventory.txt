@@ -1,0 +1,202 @@
+gid 3	total 139613	raw 0x20( )x139613
+gid 4	total 1014	raw 0x21(!)x1014
+gid 5	total 78	raw 0x22(")x78
+gid 9	total 1	raw 0x26(&)x1
+gid 10	total 92	raw 0x27(')x92
+gid 11	total 521	raw 0x28(()x521
+gid 12	total 523	raw 0x29())x523
+gid 13	total 17	raw 0x2a(*)x17
+gid 15	total 4610	raw 0x2c(,)x4610
+gid 16	total 13890	raw 0x2d(-)x13890
+gid 17	total 56065	raw 0x2e(.)x56065
+gid 18	total 2	raw 0x2f(/)x2
+gid 19	total 614	raw 0x30(0)x614
+gid 20	total 1727	raw 0x31(1)x1727
+gid 21	total 2714	raw 0x32(2)x2714
+gid 22	total 2344	raw 0x33(3)x2344
+gid 23	total 1915	raw 0x34(4)x1915
+gid 24	total 1524	raw 0x35(5)x1524
+gid 25	total 945	raw 0x36(6)x945
+gid 26	total 807	raw 0x37(7)x807
+gid 27	total 735	raw 0x38(8)x735
+gid 28	total 630	raw 0x39(9)x630
+gid 29	total 45	raw 0x3a(:)x45
+gid 30	total 1912	raw 0x3b(;)x1912
+gid 34	total 413	raw 0x3f(?)x413
+gid 35	total 3	raw 0x40(@)x3
+gid 50	total 7360	raw 0xb85(அ)x7360
+gid 51	total 3007	raw 0xb86(ஆ)x3007
+gid 52	total 5119	raw 0xb87(இ)x5119
+gid 53	total 283	raw 0xb88(ஈ)x283
+gid 54	total 3700	raw 0xb89(உ)x3700
+gid 55	total 243	raw 0xb8a(ஊ)x243
+gid 56	total 5353	raw 0xb8e(எ)x5353
+gid 57	total 685	raw 0xb8f(ஏ)x685
+gid 58	total 143	raw 0xb90(ஐ)x143
+gid 59	total 605	raw 0xb92(ஒ)x605
+gid 60	total 529	raw 0xb93(ஓ)x529
+gid 61	total 2	raw 0xb94(ஔ)x2
+gid 62	total 18395	raw 0xb95(க)x11671 0x20( )x6724
+gid 63	total 1	raw 0xb99(ங)x1
+gid 64	total 8661	raw 0xb9a(ச)x8578 0xbc8(ை)x83
+gid 65	total 983	raw 0xb9c(ஜ)x620 0x20( )x340 0xbc6(ெ)x23
+gid 66	total 148	raw 0xb9e(ஞ)x148
+gid 67	total 8412	raw 0xb9f(ட)x8411 0xbc8(ை)x1
+gid 68	total 3287	raw 0xbc8(ை)x3274 0xba3(ண)x13
+gid 69	total 20036	raw 0xba4(த)x20014 0xbc7(ே)x22
+gid 70	total 6239	raw 0xba8(ந)x3613 0xbc6(ெ)x2626
+gid 71	total 7611	raw 0xbc7(ே)x4958 0xba9(ன)x2633 0xbc8(ை)x20
+gid 72	total 16108	raw 0xbaa(ப)x16108
+gid 73	total 12583	raw 0xbc7(ே)x12452 0xbae(ம)x131
+gid 74	total 10589	raw 0xbaf(ய)x10529 0xbc7(ே)x60
+gid 75	total 8228	raw 0xbb0(ர)x8228
+gid 76	total 3852	raw 0xbc7(ே)x2303 0xbb1(ற)x1539 0xbc8(ை)x10
+gid 77	total 7438	raw 0xbb2(ல)x5040 0xbc8(ை)x2382 0xbc7(ே)x16
+gid 78	total 2325	raw 0xbb3(ள)x1566 0xbc8(ை)x759
+gid 79	total 843	raw 0xbc8(ை)x839 0xbb4(ழ)x4
+gid 80	total 18788	raw 0xbb5(வ)x18128 0xbc6(ெ)x552 0xbc7(ே)x102 0x20( )x6
+gid 81	total 362	raw 0xbc7(ே)x351 0xbb7(ஷ)x11
+gid 82	total 4	raw 0xbb8(ஸ)x4
+gid 83	total 16	raw 0xbb9(ஹ)x16
+gid 84	total 42143	raw 0xbbe(ா)x24528 0xbcb(ோ)x17364 0xbca(ொ)x251
+gid 87	total 3	raw 0xbc1(ு)x3
+gid 88	total 1	raw 0xbc2(ூ)x1
+gid 89	total 8250	raw 0xbaa(ப)x4543 0xba8(ந)x3106 0xbb5(வ)x551 0xb95(க)x46 0xb9c(ஜ)x4
+gid 90	total 26455	raw 0xbb7(ஷ)x16143 0xb95(க)x10190 0xbaf(ய)x76 0xb9a(ச)x42 0xbb5(வ)x4
+gid 91	total 15231	raw 0xba3(ண)x15052 0xb9a(ச)x133 0xbb3(ள)x35 0xbb1(ற)x10 0xb9f(ட)x1
+gid 95	total 10	raw 0xbbe(ா)x10
+gid 96	total 29	raw 0xbcc(ௌ)x29
+gid 111	total 4	raw 0x2013(–)x4
+gid 113	total 4	raw 0x2018(‘)x4
+gid 114	total 6	raw 0x2019(’)x6
+gid 115	total 28	raw 0x201c(“)x28
+gid 116	total 28	raw 0x201d(”)x28
+gid 120	total 4113	raw 0xb95(க)x4113
+gid 122	total 2194	raw 0xb9a(ச)x2194
+gid 123	total 25	raw 0xb9c(ஜ)x25
+gid 125	total 2245	raw 0xb9f(ட)x2245
+gid 126	total 576	raw 0xba3(ண)x576
+gid 127	total 6881	raw 0xba4(த)x6881
+gid 128	total 1409	raw 0xba8(ந)x1409
+gid 129	total 1396	raw 0xba9(ன)x1396
+gid 130	total 1996	raw 0xbaa(ப)x1996
+gid 131	total 862	raw 0xbae(ம)x862
+gid 132	total 1761	raw 0xbaf(ய)x1761
+gid 133	total 2151	raw 0xbb0(ர)x2151
+gid 134	total 1816	raw 0xbb1(ற)x1816
+gid 135	total 521	raw 0xbb2(ல)x521
+gid 136	total 1084	raw 0xbb3(ள)x1084
+gid 137	total 623	raw 0xbb4(ழ)x623
+gid 138	total 4571	raw 0xbb5(வ)x4571
+gid 139	total 53	raw 0xbb7(ஷ)x53
+gid 140	total 6	raw 0xbb8(ஸ)x6
+gid 142	total 825	raw 0xb95(க)x825
+gid 144	total 475	raw 0xb9a(ச)x475
+gid 145	total 557	raw 0xb9c(ஜ)x557
+gid 147	total 84	raw 0xb9f(ட)x84
+gid 148	total 133	raw 0xba3(ண)x133
+gid 149	total 698	raw 0xba4(த)x698
+gid 150	total 1845	raw 0xba8(ந)x1845
+gid 151	total 99	raw 0xba9(ன)x99
+gid 152	total 183	raw 0xbaa(ப)x183
+gid 153	total 659	raw 0xbae(ம)x659
+gid 154	total 8	raw 0xbaf(ய)x8
+gid 155	total 257	raw 0xbb0(ர)x257
+gid 156	total 126	raw 0xbb1(ற)x126
+gid 157	total 17	raw 0xbb2(ல)x17
+gid 158	total 5	raw 0xbb3(ள)x5
+gid 160	total 892	raw 0xbb5(வ)x892
+gid 161	total 2	raw 0xbb7(ஷ)x2
+gid 164	total 3702	raw 0xb95(க)x3702
+gid 166	total 3141	raw 0xb9a(ச)x3141
+gid 169	total 4207	raw 0xb9f(ட)x4207
+gid 170	total 211	raw 0xba3(ண)x211
+gid 171	total 5313	raw 0xba4(த)x5313
+gid 172	total 16	raw 0xba8(ந)x16
+gid 173	total 880	raw 0xba9(ன)x880
+gid 174	total 1492	raw 0xbaa(ப)x1492
+gid 175	total 1757	raw 0xbae(ம)x1757
+gid 176	total 1665	raw 0xbaf(ய)x1665
+gid 177	total 4422	raw 0xbb0(ர)x4422
+gid 178	total 2411	raw 0xbb1(ற)x2411
+gid 179	total 1402	raw 0xbb2(ல)x1402
+gid 180	total 716	raw 0xbb3(ள)x716
+gid 181	total 701	raw 0xbb4(ழ)x701
+gid 182	total 1094	raw 0xbb5(வ)x1094
+gid 183	total 497	raw 0xb95(க)x497
+gid 185	total 175	raw 0xb9a(ச)x175
+gid 188	total 16	raw 0xb9f(ட)x16
+gid 190	total 629	raw 0xba4(த)x629
+gid 191	total 14	raw 0xba8(ந)x14
+gid 192	total 8	raw 0xba9(ன)x8
+gid 193	total 435	raw 0xbaa(ப)x435
+gid 194	total 207	raw 0xbae(ம)x207
+gid 195	total 57	raw 0xbaf(ய)x57
+gid 196	total 79	raw 0xbb0(ர)x79
+gid 197	total 4	raw 0xbb1(ற)x4
+gid 198	total 347	raw 0xbb2(ல)x347
+gid 201	total 10	raw 0xbb5(வ)x10
+gid 202	total 18	raw 0xb95(க)x18
+gid 203	total 3	raw 0xb95(க)x3
+gid 208	total 8	raw 0xbb8(ஸ)x8
+gid 212	total 7206	raw 0xb95(க)x7206
+gid 213	total 4378	raw 0xb99(ங)x4378
+gid 214	total 1005	raw 0xb9a(ச)x1005
+gid 215	total 625	raw 0xb9e(ஞ)x625
+gid 216	total 5016	raw 0xb9f(ட)x5016
+gid 217	total 3210	raw 0xba3(ண)x3210
+gid 218	total 10096	raw 0xba4(த)x10096
+gid 219	total 5960	raw 0xba8(ந)x5960
+gid 220	total 4669	raw 0xbaa(ப)x4669
+gid 221	total 18806	raw 0xbae(ம)x18806
+gid 222	total 3744	raw 0xbaf(ய)x3744
+gid 223	total 10489	raw 0xbb0(ர)x10489
+gid 224	total 9984	raw 0xbb2(ல)x9984
+gid 225	total 308	raw 0xbb5(வ)x308
+gid 226	total 1231	raw 0xbb4(ழ)x1231
+gid 227	total 4461	raw 0xbb3(ள)x4461
+gid 228	total 2769	raw 0xbb1(ற)x2769
+gid 229	total 17298	raw 0xba9(ன)x17298
+gid 230	total 1035	raw 0xbb8(ஸ)x1035
+gid 232	total 205	raw 0xbb7(ஷ)x205
+gid 233	total 36	raw 0xb9c(ஜ)x36
+gid 260	total 5	raw 0x41(A)x5
+gid 262	total 6	raw 0x43(C)x6
+gid 263	total 2	raw 0x44(D)x2
+gid 265	total 2	raw 0x46(F)x2
+gid 266	total 5	raw 0x47(G)x5
+gid 267	total 9	raw 0x48(H)x9
+gid 268	total 24	raw 0x49(I)x24
+gid 269	total 3	raw 0x4a(J)x3
+gid 270	total 1	raw 0x4b(K)x1
+gid 271	total 9	raw 0x4c(L)x9
+gid 272	total 9	raw 0x4d(M)x9
+gid 273	total 4	raw 0x4e(N)x4
+gid 275	total 6	raw 0x50(P)x6
+gid 278	total 18	raw 0x53(S)x18
+gid 281	total 4	raw 0x56(V)x4
+gid 282	total 2	raw 0x57(W)x2
+gid 284	total 4	raw 0x59(Y)x4
+gid 286	total 51	raw 0x61(a)x51
+gid 287	total 15	raw 0x62(b)x15
+gid 288	total 7	raw 0x63(c)x7
+gid 289	total 18	raw 0x64(d)x18
+gid 290	total 66	raw 0x65(e)x66
+gid 291	total 4	raw 0x66(f)x4
+gid 292	total 20	raw 0x67(g)x20
+gid 293	total 18	raw 0x68(h)x18
+gid 294	total 29	raw 0x69(i)x29
+gid 295	total 3	raw 0x6a(j)x3
+gid 296	total 5	raw 0x6b(k)x5
+gid 297	total 45	raw 0x6c(l)x45
+gid 298	total 20	raw 0x6d(m)x20
+gid 299	total 33	raw 0x6e(n)x33
+gid 300	total 43	raw 0x6f(o)x43
+gid 301	total 1	raw 0x70(p)x1
+gid 303	total 39	raw 0x72(r)x39
+gid 304	total 28	raw 0x73(s)x28
+gid 305	total 33	raw 0x74(t)x33
+gid 306	total 21	raw 0x75(u)x21
+gid 307	total 9	raw 0x76(v)x9
+gid 308	total 7	raw 0x77(w)x7
+gid 310	total 28	raw 0x79(y)x28
