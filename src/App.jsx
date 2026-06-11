@@ -10,6 +10,7 @@ import CategoryTabs from './components/CategoryTabs.jsx'
 import SongGrid from './components/SongGrid.jsx'
 import SongDetail from './components/SongDetail.jsx'
 import PptStudio from './components/PptStudio.jsx'
+import Footer from './components/Footer.jsx'
 
 // Tamil collation isn't trivial; localeCompare with 'ta' keeps the rail sane.
 const byTamil = (a, b) => a.localeCompare(b, 'ta')
@@ -154,6 +155,7 @@ export default function App() {
                 onCopy={handleCopy}
               />
             )}
+            {!selectedSong && <Footer />}
           </div>
         </main>
       </div>
